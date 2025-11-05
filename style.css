@@ -1,0 +1,79 @@
+/* ---- 1. Global & Font Styles ---- */
+/* نستخدم خطوط عصرية ونظيفة */
+body {
+    font-family: 'Lato', sans-serif; /* خط نظيف للمحتوى */
+    padding-top: 56px; 
+    background-color: #f8f9fa; /* خلفية رمادية فاتحة جداً */
+}
+
+h1, h2, h3, h4, h5, .navbar-brand {
+    font-family: 'Montserrat', serif; /* خط عريض وعصري للعناوين */
+    font-weight: 700;
+}
+
+.section-title {
+    margin-bottom: 3rem;
+    font-size: 2.5rem;
+}
+
+/* ---- 2. Hero Section Styling ---- */
+#hero {
+    height: 90vh; /* 90% من ارتفاع الشاشة */
+    /* صورة جديدة ترمز للتصميم أو البرمجة */
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)), url('https://picsum.photos/seed/webdesign/1920/1080');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* نفس تأثير البارالاكس */
+}
+
+.hero-content {
+    background: rgba(0, 0, 0, 0.3);
+    padding: 2.5rem;
+    border-radius: 10px;
+}
+
+/* ---- 3. Custom Button Style ---- */
+/* نستخدم اللون الأزرق الأساسي لـ Bootstrap كهوية لنا */
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    padding: 0.75rem 1.5rem;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.btn-primary:hover {
+    background-color: #0b5ed7;
+    border-color: #0a58ca;
+}
+
+/* ---- 4. Card & Icon Styles ---- */
+.card-icon {
+    font-size: 3rem; /* تكبير الأيقونات */
+    color: #0d6efd; /* جعلها باللون الأساسي */
+}
+
+.list-group-item {
+    background-color: transparent; /* جعل الخلفية شفافة */
+    border: none;
+    font-size: 1.1rem;
+    padding-left: 0;
+}
+
+.list-group-flush .list-group-item {
+    border: 0;
+}
+
+/* ---- 5. Animation Styles (Same as before) ---- */
+/* هذا الكود لم يتغير على الإطلاق */
+.hidden {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.show {
+    opacity: 1;
+    transform: translateY(0);
+}

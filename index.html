@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Elsheef Restaurant | Cairo</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      body {
+        scroll-behavior: smooth;
+        font-family: "Poppins", sans-serif;
+      }
+      /* Navbar */
+      .navbar {
+        background-color: rgba(0, 0, 0, 0.7);
+      }
+      .navbar .nav-link {
+        color: #fff !important;
+        font-weight: 500;
+      }
+      .navbar .nav-link:hover {
+        color: #ffcc00 !important;
+      }
+
+      /* Hero Section */
+      .hero {
+        background: url("https://images.unsplash.com/photo-1600891964599-f61ba0e24092")
+          center/cover no-repeat;
+        height: 100vh;
+        color: white;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+      }
+      .hero h1 {
+        font-size: 3rem;
+        font-weight: bold;
+      }
+      .hero button {
+        margin-top: 20px;
+      }
+
+      /* General Styles */
+      .section-title {
+        text-align: center;
+        margin-bottom: 50px;
+      }
+      .menu-item img {
+        width: 100%;
+        border-radius: 10px;
+      }
+      footer {
+        background-color: #222;
+        color: #ccc;
+        padding: 40px 0;
+      }
+      footer a {
+        color: #ffcc00;
+        text-decoration: none;
+      }
+      footer a:hover {
+        text-decoration: underline;
+      }
+
+      /* Fade-in animation */
+      .fade-in {
+        opacity: 0;
+        transform: translateY(20px);
+        transition: all 0.6s ease-in-out;
+      }
+      .fade-in.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-warning" href="#home">Elsheef</a>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+          <ul class="navbar-nav">
+            <li class="nav-item">
+              <a class="nav-link" href="#about">About</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#menu">Menu</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#reservation">Reservation</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#location">Location</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="#contact">Contact</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+      <h1>Elsheef Restaurant</h1>
+      <p class="lead">
+        A taste you’ll never forget — Authentic flavors from Cairo
+      </p>
+      <button class="btn btn-warning btn-lg">Book a Table</button>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="container py-5 fade-in">
+      <div class="section-title">
+        <h2>About Us</h2>
+        <p>
+          At Elsheef, we bring the warmth of Egyptian hospitality to your plate.
+          Located in the heart of Cairo, we specialize in crafting dishes that
+          blend traditional recipes with modern flair.
+        </p>
+      </div>
+    </section>
+
+    <!-- Menu Highlights -->
+    <section id="menu" class="bg-light py-5 fade-in">
+      <div class="container">
+        <div class="section-title">
+          <h2>Our Signature Dishes</h2>
+          <p>Discover the most loved meals by our guests.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4 menu-item">
+            <img
+              src="images/504344098_1143813424439661_626102104184566211_n.jpg"
+              alt="Koshari"
+            />
+          </div>
+          <div class="col-md-4 menu-item">
+            <img
+              src="images/504828469_1145355750952095_1924102554975328598_n.jpg"
+              alt="Grilled Kebabs"
+            />
+          </div>
+          <div class="col-md-4 menu-item">
+            <img
+              src="images/507569817_1150882130399457_8108709621961774333_n.jpg"
+              alt="Molokhia"
+            />
+          </div>
+          <div class="col-md-4 menu-item">
+            <img
+              src="images/520314535_1177108311110172_1989280650875227115_n.jpg"
+              alt="Molokhia"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reservations -->
+    <section id="reservation" class="container py-5 fade-in">
+      <div class="section-title">
+        <h2>Book a Table</h2>
+        <p>
+          Reserve your spot easily and enjoy an unforgettable meal at Elsheef.
+        </p>
+      </div>
+      <form class="row g-3 justify-content-center">
+        <div class="col-md-5">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="Your Name"
+            required
+          />
+        </div>
+        <div class="col-md-5">
+          <input
+            type="email"
+            class="form-control"
+            placeholder="Email Address"
+            required
+          />
+        </div>
+        <div class="col-md-5">
+          <input
+            type="text"
+            class="form-control"
+            placeholder="Phone Number"
+            required
+          />
+        </div>
+        <div class="col-md-5">
+          <input type="datetime-local" class="form-control" required />
+        </div>
+        <div class="col-12 text-center">
+          <button type="submit" class="btn btn-warning btn-lg">
+            Submit Reservation
+          </button>
+        </div>
+      </form>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="py-5 fade-in">
+      <div class="container text-center">
+        <div class="section-title">
+          <h2>Our Location</h2>
+          <p>Visit us in the heart of Kafr Saqr, El Sharqia.</p>
+        </div>
+        <div class="ratio ratio-16x9">
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d705.1094179836432!2d31.627858!3d30.7923325!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14f8270071ef2fcb%3A0x871968b56d7af9ff!2z2YXYt9i52YUg2KfZhNi02YrZgSDZhNmE2YXYtNmI2YrYp9iq!5e1!3m2!1sen!2seg!4v1762269554202!5m2!1sen!2seg"
+            width="100%"
+            height="450"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+          ></iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <footer id="contact">
+      <div class="container text-center">
+        <h4>Contact & Location</h4>
+        <p>
+          <i class="fa-solid fa-location-dot"></i> El Sharqia, Kafr Saqr, Egypt
+        </p>
+        <p><i class="fa-solid fa-phone"></i> +20 1008854157</p>
+        <p><i class="fa-solid fa-envelope"></i> info@elsheef.com</p>
+        <div class="social mt-3">
+          <a href="https://www.facebook.com/profile.php?id=100064330411751"
+            ><i class="fab fa-facebook fa-lg mx-2"></i
+          ></a>
+        </div>
+        <p class="mt-4">&copy; 2025 Elsheef Restaurant. All Rights Reserved.</p>
+      </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const elements = document.querySelectorAll(".fade-in");
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) entry.target.classList.add("show");
+          });
+        },
+        { threshold: 0.2 }
+      );
+      elements.forEach((el) => observer.observe(el));
+    </script>
+  </body>
+</html>
